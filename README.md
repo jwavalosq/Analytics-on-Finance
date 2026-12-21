@@ -54,7 +54,7 @@ python scripts/build_notebooks.py
 python scripts/run_notebooks.py
 ```
 
-Note: in the original build, direct curl in `scripts/download_data.sh` succeeded while Python requests intermittently timed out on FRED. If the Python download stalls for you, use the shell script for the FRED files and the Python script for the Yahoo file. See `BUILD_REPORT.md` for the full story, and `data/raw/PROVENANCE.md` for every file and URL.
+Note: in the original build, direct curl in `scripts/download_data.sh` succeeded while Python requests intermittently timed out on FRED. If the Python download stalls for you, use the shell script for the FRED files and the Python script for the Yahoo file. See [`BUILD_REPORT.md`](BUILD_REPORT.md) for the full story, and [`data/raw/PROVENANCE.md`](data/raw/PROVENANCE.md) for every file and URL.
 
 ## What the limits are, stated honestly
 
@@ -69,7 +69,7 @@ Note: in the original build, direct curl in `scripts/download_data.sh` succeeded
 
 ## Sources
 
-Market and macro data: Yahoo Finance public chart API and FRED, Federal Reserve Bank of St. Louis. Every file and URL is listed in `data/raw/PROVENANCE.md`. SVB facts: Federal Reserve review of SVB supervision, April 2023; SVB Financial Group 10-K for year end 2022; joint Treasury, Federal Reserve, and FDIC statement, March 12, 2023; FDIC failed bank information.
+Market and macro data: Yahoo Finance public chart API and FRED, Federal Reserve Bank of St. Louis. Every file and URL is listed in [`data/raw/PROVENANCE.md`](data/raw/PROVENANCE.md). SVB facts: Federal Reserve review of SVB supervision, April 2023; SVB Financial Group 10-K for year end 2022; joint Treasury, Federal Reserve, and FDIC statement, March 12, 2023; FDIC failed bank information.
 
 ## Also in this repo, preserved unchanged
 
