@@ -1,6 +1,6 @@
 # Finance Analytics: Markets, Risk, and the SVB Lesson
 
-Read the story version on the live site: https://jwavalosq.github.io/Analytics-on-Finance/
+Read the story version on the live site: [https://jwavalosq.github.io/Analytics-on-Finance/](https://jwavalosq.github.io/Analytics-on-Finance/)
 
 ## The question I started with
 
